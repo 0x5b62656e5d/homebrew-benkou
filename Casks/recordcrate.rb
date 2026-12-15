@@ -1,6 +1,6 @@
 cask "recordcrate" do
-  version "1.0.1"
-  sha256 "d614288645b4647644f1c3c7e22d6e445a38fed614ceaaf60f53dce4c9a70d83"
+  version "1.1.0"
+  sha256 "3d341a5de2f77a5c97134f3d447072d509f1994775ca00d5f25dad00aa063bb3"
 
   url "https://github.com/0x5b62656e5d/Recordcrate/releases/download/v#{version}/Recordcrate.zip"
   name "Recordcrate"
